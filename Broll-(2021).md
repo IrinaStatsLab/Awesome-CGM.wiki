@@ -17,7 +17,7 @@ The study is about Type 2 diabetic individuals using Dexcom G4.
 ## Pre-processing Script
 
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Broll2021/preprocessor.r) R Script.
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Broll2021/preprocessor.R) R Script.
 
 ## Use agreements
 
