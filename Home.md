@@ -13,7 +13,7 @@ Below is a table of CGM datasets with the links. Click the name of a data set fo
 | [**Chase (2005)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Chase-(2005)) |200 | Type 1 | Children (7-18) | Medtronic CGMS<br>& Cygnus GlucoWatch G2 Biographer (GWB) | 6 months 
 | [**Colas (2019)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Colas-(2019)) | 208 (17) | Healthy & Type 2 | Adults (18+) | iPro | Varies |
 | [**Dubosson (2018)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Dubosson-(2018)) | 9 | Type 1 | Adults (18+) | iPro 2 Professional CGM | 4 days |
-| [**Hall (2018)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Hall-(2018)) | 57 | Healthy | Adults (18+) | Dexcom G4 | Varies |
+| [**Hall (2018)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Hall-(2018)) | 57 | Healthy & Pre-diabetes | Adults (18+) | Dexcom G4 | Varies |
 | [**Lynch (2022)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Lynch-(2022)) | 90 | Type 1 | Adults and children (6-71 years) | Dexcom G6 | 13 weeks |
 | [**Marling (2020)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Marling-(2020)) | 12 | Type 1 | Adults (18+) | Medtronic Enlite CGM | 8 weeks |
 | [**O'Malley (2021)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/OMalley-(2021)) | 168 | Type 1 | Children and adults (14+) | Dexcom G6 & t:Slim X2 with Control-IQ Technology | 6 months |
