@@ -15,7 +15,7 @@ The current study focused to evaluate the transition of Type 1 diabetes manageme
 ## Pre-processing Script
 
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor](https://github.com/IrinaStatsLab/Awesome-CGM/blob/master/R/Lynch2022/preprocessor.R)
+- [CGM pre-processor](https://github.com/IrinaStatsLab/Awesome-CGM/blob/master/R/Lynch2022/Lynch2022_preprocessor.R)
 
 ## Use agreements
 
