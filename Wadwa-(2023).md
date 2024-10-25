@@ -15,7 +15,7 @@ The study is about young children (ages 2–6) with Type 1 diabetes using the t:
 
 ## Pre-processing Script
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor](https://github.com/IrinaStatsLab/Awesome-CGM/blob/master/R/Wadwa2023/preprocessor.R) R Script.
+- [CGM pre-processor](https://github.com/IrinaStatsLab/Awesome-CGM/blob/master/R/Wadwa2023/Wadwa2023_preprocessor.R) R Script.
 
 ## Use agreements 
 This data set comes with the following data use agreement:  
