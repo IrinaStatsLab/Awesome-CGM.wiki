@@ -1,4 +1,4 @@
-[Link to CGM data](https://public.jaeb.org/t1dx/stdy/329) - Must enter name, email, institution and purpose upon download.
+[Link to CGM data](https://public.jaeb.org/dataset/546) - Must enter name, email, institution and purpose upon download.
 
 [Link to original paper](https://care.diabetesjournals.org/content/40/4/538)
 
