@@ -19,9 +19,13 @@ Below is a script to pre-process the CGM data:
 
 ## Use agreements
 
-This data set comes with the following data use agreement:
-> The study data entry and study management systems used by clinical sites and by Jaeb research staff will be secured and password protected.
-> At the end of the study, all study databases will be de-identified and archived at Jaeb Center for
-> Health Research and the University of Virginia Center for Diabetes Technology. Permission to transmit data will be included in the informed consent.
+1. Users must include the following attribution (specific to the study) in any publication, presentation, or communications:
+“The source of the data is [Author/Rightsholder. (Year). Title of data set (Version number) [Description of form]. Retrieved from http:// ] The analyses content and conclusions presented herein are solely the responsibility of the authors and have not been reviewed or approved by [add study group name, study sponsor name and/or project name].”
+
+See ReadMe file for attribution example specific to this dataset.
+2. The Publisher of the Dataset makes no representation, guarantee, or warranty express or implied regarding the Dataset for any reason or purpose;
+3. Users take full responsibility for the manner of use, and complying with all applicable rules and regulations that govern the download and use of the Dataset;
+4. Users take full responsibility for any liability that comes from their use, including third-party liability;
+5. Publisher of the Dataset is not responsible for liability stemming from Users download and/or use of the Dataset.
 
 The above use agreement comes from the JAEB website.
