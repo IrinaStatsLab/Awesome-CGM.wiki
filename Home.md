@@ -17,7 +17,7 @@ Below is a table of CGM datasets with the links. Click the name of a data set fo
 | [**Lynch (2022)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Lynch-(2022)) | 90 | Type 1 | Adults and children (6-71 years) | Dexcom G6 | 13 weeks |
 | [**Marling (2020)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Marling-(2020)) | 12 | Type 1 | Adults (18+) | Medtronic Enlite CGM | 8 weeks |
 | [**O'Malley (2021)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/OMalley-(2021)) | 168 | Type 1 | Children and adults (14+) | Dexcom G6 & t:Slim X2 with Control-IQ Technology | 6 months |
-| [**Shah (2019)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Shah-(2019)) | 153 | Healthy | Mixed (6 years and older) | Dexcom G6 | Varies |
+| [**Shah (2019)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Shah-(2019)) | 168 | Healthy | Mixed (6 years and older) | Dexcom G6 | Varies |
 | [**Tamborlane (2008)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Tamborlane-(2008)) | 451 | Type 1 | Mixed (Age 8+) | FreeStyle Navigator<br>& Dexcom SEVEN<br>& Medtronic Paradigm  | 6 months  
 | [**Tsalikian (2005)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Tsalikian-(2005)) | 50 | Type 1|Children (10-18) |OneTouch Ultra Meter | 48 hours |
 | [**Weinstock (2016)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Weinstock-(2016)) | 200 | Type 1 |Older Adults (60+) |Dexcom SEVEN PLUS | 14 days |
