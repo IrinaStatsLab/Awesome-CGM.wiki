@@ -1,6 +1,6 @@
 [Link to CGM data](https://public.jaeb.org/dataset/573) - Must enter name, email, institution, and purpose upon download.
 
-[Link to original paper](https://doi.org/10.1089/dia.2020.0472)
+[Link to original paper](https://www.nejm.org/doi/full/10.1056/NEJMoa1907863)
 
 [Link back to table](https://github.com/irinagain/Awesome-CGM/wiki)
 
