@@ -15,7 +15,7 @@ Below is a table of CGM datasets with the links. Click the name of a data set fo
 | [**Colas (2019)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Colas-(2019)) | 208 (17) | Healthy & Type 2 | Adults (18+) | iPro | Varies |
 | [**Dubosson (2018)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Dubosson-(2018)) | 9 | Type 1 | Adults (18+) | iPro 2 Professional CGM | 4 days |
 | [**Hall (2018)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Hall-(2018)) | 57 | Healthy & Pre-diabetes | Adults (18+) | Dexcom G4 | Varies |
-| [**Lynch (2022)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Lynch-(2022)) | 90 | Type 1 | Adults and children (6-71 years) | Dexcom G6 | 13 weeks |
+| [**Lynch (2022)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Lynch-(2022)) | 440 | Type 1 | Adults and children (6-71 years) | Dexcom G6 | 13 weeks |
 | [**Marling (2020)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Marling-(2020)) | 12 | Type 1 | Adults (18+) | Medtronic Enlite CGM | 8 weeks |
 | [**Shah (2019)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Shah-(2019)) | 168 | Healthy | Mixed (6 years and older) | Dexcom G6 | Varies |
 | [**Tamborlane (2008)**](https://github.com/IrinaStatsLab/Awesome-CGM/wiki/Tamborlane-(2008)) | 451 | Type 1 | Mixed (Age 8+) | FreeStyle Navigator<br>& Dexcom SEVEN<br>& Medtronic Paradigm  | 6 months  
