@@ -6,7 +6,7 @@
 
 ## Study Summary
 
-The current study focused to evaluate the transition of Type 1 diabetes management from a hybrid closed-loop system using an insulin pump and CGM to a biotic pancreas. The Dexcom G6 CGM was used across a population group aged between 6 and 71 years over a 13-week period, with a sample size of 90 participants. These 90 participants were part of an initial randomized controlled trial (RCT) focusing on insulin-only biotic pancreas (BP) systems, selected from a broader cohort of approximately 440 enrolled patients, as part of a stage-by-stage study design.
+The current study focused to evaluate the transition of Type 1 diabetes management from a hybrid closed-loop system using an insulin pump and CGM to a biotic pancreas. The Dexcom G6 CGM was used across a population group aged between 6 and 71 years over a 13-week period, with a sample size of 90 participants. These 90 participants were part of an initial randomized controlled trial (RCT) focusing on insulin-only biotic pancreas (BP) systems, selected from a broader cohort of approximately 440 enrolled patients, as part of a stage-by-stage study design. All 440 patients are available in the dataset.
 
 | Sample size | Diabetes Type | Population Group | CGM device | Duration |
 |:---:|:---:|:---:|:---:|:---:|
